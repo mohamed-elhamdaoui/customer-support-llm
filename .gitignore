@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Datasets
+data/raw/*
+data/interim/*
+data/processed/*
+
+# Model weights
+artifacts/*
+checkpoints/
+*.safetensors
+*.bin
+*.pt
+*.pth
+
+# Experiment outputs
+mlruns/
+wandb/
+runs/
+*.log
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
